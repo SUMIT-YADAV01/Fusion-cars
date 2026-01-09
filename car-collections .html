@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Collections - Car Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e6dfd1;
+            color: #333;
+        }
+
+        .navbar {
+            width: 100%;
+            height: 50px;
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            background-color: black;
+            align-items: center;
+            margin: 0;
+        }
+
+        .navbar img {
+            width: 150px;
+            height: 80px;
+        }
+
+        .navlinks {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .navlinks a {
+            text-decoration: none;
+            font-size: 20px;
+            color: white;
+        }
+
+        .navlinks a:hover {
+            color: #ccc;
+        }
+
+        .btn {
+            display: flex;
+            gap: 10px;
+        }
+
+        .nav {
+            width: 90px;
+            height: 40px;
+            color: black;
+            background-color: white;
+            border-radius: 20px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .nav a {
+            color: black;
+            text-decoration: none;
+        }
+
+        .collections-section {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .collections-title {
+            font-size: 2.5rem;
+            color: #3b4d40;
+            margin-bottom: 50px;
+        }
+
+        .collections-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .car-card {
+            background-color: #f4efe4;
+            border-radius: 15px;
+            flex: 1 1 300px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease-in-out;
+            text-align: center;
+          
+        }
+
+        .car-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .car-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .car-card h3 {
+            color: #2f3e34;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .car-card p {
+            color: #4b564e;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .car-card a {
+            color: #3b4d40;
+            text-decoration: none;
+            font-weight: bold;
+            border: 1px solid #3b4d40;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .car-card a:hover {
+            background-color: #3b4d40;
+            color: white;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        footer a {
+            color: #ccc;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .collections-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .car-card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <img src="https://fusioncars.in/wp-content/themes/Fusion%20Cars/assets/images/header_logo.png" alt="Car Hub Logo">
+        <ul class="navlinks">
+            <li><a href="gwagon.html">Home</a></li>
+            <li><a href="gwagon2.html">Products</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="#about">About us</a></li>
+            <li><a href="#services">Services</a></li>
+        </ul>
+        <div class="btn">
+            <button class="nav"><a href="signin.html">Sign in</a></button>
+            <button class="nav"><a href="login.html">Login</a></button>
+        </div>
+    </nav>
+
+    <section class="collections-section">
+        <h1 class="collections-title">Our Car Collections</h1>
+        <div class="collections-container">
+            <div class="car-card">
+                <img src="porsche-removebg-preview (1).png" alt="Porsche 911 Carrera">
+                <h3>Porsche 911 Carrera</h3>
+                <p>A legendary sports car combining performance, luxury, and timeless design. Powered by a twin-turbocharged flat-six engine for thrilling acceleration and precision handling.</p>
+                <a href="gwagon2.html">View Details</a>
+            </div>
+            <div class="car-card">
+                <img src="gwagon4-removebg-preview.png" alt="Mercedes-Benz G-Class G63">
+                <h3>Mercedes-Benz G-Class G63</h3>
+                <p>An iconic SUV known for its rugged design and unmatched off-road capability. Features a powerful V8 engine and luxurious interior for ultimate performance.</p>
+                <a href="gwagon2.html">View Details</a>
+            </div>
+            <!-- Add more cars if needed -->
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Car Hub | Designed by Devesh Kumar Yadav |
+        <a href="#">LinkedIn</a> | <a href="#">GitHub</a> | <a href="#">Portfolio</a>
+    </footer>
+</body>
+</html>
